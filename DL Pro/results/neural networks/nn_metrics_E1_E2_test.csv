@@ -1,0 +1,5 @@
+Model,Feature set,Threshold rule,ROC-AUC,PR-AUC,Precision,Recall,F1,Threshold
+E1,standard,0.5,0.6967,0.3332,0.5075,0.0296,0.056,0.5
+E1,standard,val-best-F1,0.6967,0.3332,0.305,0.586,0.4012,0.1981
+E2,standard,0.5,0.6995,0.3365,0.5872,0.0045,0.0089,0.5
+E2,standard,val-best-F1,0.6995,0.3365,0.3088,0.5844,0.4041,0.2042

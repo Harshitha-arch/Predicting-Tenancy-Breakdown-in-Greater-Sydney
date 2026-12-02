@@ -1,0 +1,9 @@
+Question,Comparison,PR-AUC difference,95% CI,Clear difference?
+Does a basic network beat Logistic Regression?,E1  minus  LogReg,0.016275849168143508,+0.0136 to +0.0191,Yes
+Does a basic network beat Gradient Boosting?,E1  minus  GradBoost,-0.016403715959156295,-0.0185 to -0.0145,Yes
+Did regularisation help (E2 vs E1)?,E2  minus  E1,0.003299755056205056,+0.0014 to +0.0053,Yes
+Did class weights improve ranking (E3 vs E2)?,E3  minus  E2,0.0006649700497698419,+0.0001 to +0.0013,Yes
+Best network vs best baseline,E3  minus  GradBoost,-0.012438990853181398,-0.0144 to -0.0105,Yes
+Cost of early warning: neural network,E4  minus  E3,-0.010800818624430275,-0.0121 to -0.0094,Yes
+Cost of early warning: Gradient Boosting,GradBoost (early warning)  minus  GradBoost,-0.019515592097241685,-0.0215 to -0.0175,Yes
+E4 vs early-warning Gradient Boosting,E4  minus  GradBoost (early warning),-0.0037242173803699874,-0.0055 to -0.0020,Yes
